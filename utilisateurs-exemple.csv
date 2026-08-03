@@ -1,0 +1,4 @@
+Prenom,Nom,Login,Service,OU,Groupe
+Jean,Dupont,jdupont,Comptabilite,"OU=Comptabilite,OU=Utilisateurs,DC=entreprise,DC=local",GRP-Comptabilite
+Marie,Lefevre,mlefevre,Ressources Humaines,"OU=RH,OU=Utilisateurs,DC=entreprise,DC=local",GRP-RH
+Paul,Nguema,pnguema,Informatique,"OU=IT,OU=Utilisateurs,DC=entreprise,DC=local",GRP-IT
